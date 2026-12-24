@@ -1,3 +1,10 @@
+<img width="1280" height="800" alt="3" src="https://github.com/user-attachments/assets/84e9b2fb-1dfd-4084-9394-162ca5a12170" />
+<img width="1280" height="800" alt="2" src="https://github.com/user-attachments/assets/4614c411-ba6b-429e-aa7a-8c08b957afb6" />
+<img width="2560" height="1600" alt="1" src="https://github.com/user-attachments/assets/d53099f9-5e3a-48a2-8990-0226bab393e4" />
+<img width="1280" height="800" alt="4" src="https://github.com/user-attachments/assets/d51e6e77-81ea-4b63-a605-7d8c3d8fe255" />
+
+
+
 🛡️ Scam Shield — Phishing & Newly Registered Domain Detector
 
 Scam Shield is a lightweight, privacy-first browser extension (Chrome, Brave, Edge, Firefox) that protects users from newly created phishing websites, fake payment gateways, and fraudulent clones before they enter sensitive information.
