@@ -31,3 +31,10 @@ Most phishing attacks rely on freshly registered domains (often only a few hours
 🔒 Privacy
 
 Scam Shield does not collect or store any personal user data. See PRIVACY.md for details.
+
+## Support the Project
+If Scam Shield helped you, you can support the author via crypto:
+
+* **Bitcoin (BTC):** `bc1ql6c60rlr8qv8q60uj8m5dg4zxskptu8skwzlw8`
+* **USDT (TRC-20):** `TQAGcpvYTvjFMc3u5cBj5R3feeCamw1N8e`
+* **USDT (BEP-20):** `0x4508A4fE01A7d04EDB8CF9c1048Ba4d3F0Bb24AE`
