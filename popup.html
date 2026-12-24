@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      width: 320px;
+      margin: 0;
+      padding: 16px;
+      font-family: Arial, sans-serif;
+      background: #18191c;
+      color: #ffffff;
+    }
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid #2e3036;
+      padding-bottom: 10px;
+    }
+    .header img {
+      width: 28px;
+      height: 28px;
+    }
+    .header h1 {
+      font-size: 16px;
+      margin: 0;
+      color: #ff5252;
+    }
+    .card {
+      background: #23252a;
+      border-radius: 8px;
+      padding: 12px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      line-height: 1.5;
+    }
+    .domain-name {
+      font-weight: bold;
+      font-size: 15px;
+      color: #90caf9;
+      word-break: break-all;
+    }
+    .badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 4px;
+      font-weight: bold;
+      font-size: 12px;
+      margin-top: 6px;
+    }
+    .badge-safe { background: #2e7d32; color: #fff; }
+    .badge-warn { background: #d32f2f; color: #fff; }
+    label {
+      display: block;
+      font-size: 12px;
+      color: #b0b3b8;
+      margin-bottom: 4px;
+      margin-top: 8px;
+    }
+    select, input[type="number"] {
+      width: 100%;
+      padding: 7px 8px;
+      border-radius: 5px;
+      border: 1px solid #3e4149;
+      background: #18191c;
+      color: #ffffff;
+      font-size: 13px;
+      box-sizing: border-box;
+    }
+    .threshold-hint {
+      display: none;
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 5px;
+      background: rgba(255, 179, 0, 0.14);
+      border: 1px solid #ffb300;
+      color: #ffe082;
+      font-size: 11.5px;
+      line-height: 1.4;
+    }
+    button {
+      width: 100%;
+      margin-top: 12px;
+      padding: 9px;
+      background: #d32f2f;
+      color: #ffffff;
+      border: none;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 13px;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #b71c1c;
+    }
+    .status-msg {
+      text-align: center;
+      font-size: 12px;
+      color: #81c784;
+      margin-top: 6px;
+      min-height: 16px;
+    }
+  </style>
+</head>
+<body>
+  <div class="header">
+    <img src="icon48.png" alt="Logo">
+    <h1>Scam Shield v1.5</h1>
+  </div>
+
+  <div class="card" id="site-info">
+    <div class="domain-name" id="domain-label">...</div>
+    <div id="age-label">...</div>
+    <div id="badge-box"></div>
+  </div>
+
+  <div class="card">
+    <label for="lang-select" id="lbl-lang">Language:</label>
+    <select id="lang-select">
+      <option value="auto" id="opt-auto">Auto (Browser language)</option>
+      <option value="ru">Русский (RU)</option>
+      <option value="en">English (EN)</option>
+      <option value="es">Español (ES)</option>
+      <option value="zh_hans">中文 简体 (Simplified)</option>
+      <option value="zh_hant">中文 繁體 (Traditional)</option>
+      <option value="ja">日本語 (Japanese)</option>
+      <option value="ko">한국어 (Korean)</option>
+      <option value="hi">हिन्दी (Hindi)</option>
+      <option value="ar">العربية (Arabic)</option>
+      <option value="pt">Português (PT)</option>
+      <option value="fr">Français (FR)</option>
+      <option value="de">Deutsch (DE)</option>
+      <option value="it">Italiano (IT)</option>
+      <option value="tr">Türkçe (TR)</option>
+      <option value="vi">Tiếng Việt (VI)</option>
+      <option value="id">Bahasa Indonesia (ID)</option>
+      <option value="uk">Українська (UK)</option>
+      <option value="pl">Polski (PL)</option>
+    </select>
+
+    <label for="days-input" id="lbl-days">New site threshold (days):</label>
+    <input type="number" id="days-input" min="1" max="100000" value="30">
+    <div class="threshold-hint" id="threshold-hint"></div>
+
+    <button id="save-btn">Save &amp; Apply</button>
+    <div class="status-msg" id="status-msg"></div>
+  </div>
+
+  <script src="popup.js"></script>
+</body>
+</html>

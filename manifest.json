@@ -1,0 +1,36 @@
+{
+  "manifest_version": 3,
+  "name": "Scam Shield — Anti-Phishing & Fresh Domain Guard",
+  "version": "1.4",
+  "description": "Detects newly registered websites requesting payment, card details, or personal data in 18 languages.",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    }
+  },
+  "permissions": ["storage", "tabs"],
+  "host_permissions": [
+    "https://rdap.org/*",
+    "https://rdap.tcinet.ru/*",
+    "https://api.whois.vu/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "all_frames": true,
+      "run_at": "document_start"
+    }
+  ]
+}
